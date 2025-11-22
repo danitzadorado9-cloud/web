@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encanto Artesanal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Encanto Artesanal</h1>
+    <p>Manualidades hechas a mano con amor</p>
+</header>
+
+<nav>
+    <a href="#" onclick="mostrarSeccion('inicio')">Inicio</a>
+    <a href="#" onclick="mostrarSeccion('catalogo')">Catálogo</a>
+    <a href="#" onclick="mostrarSeccion('carrito')">Carrito</a>
+    <a href="#" onclick="mostrarSeccion('contacto')">Contacto</a>
+</nav>
+
+<section id="inicio" class="active">
+    <h2>Bienvenidos a Encanto Artesanal</h2>
+    <p>Descubre nuestras creaciones únicas hechas con amor.</p>
+    <img src="logo de pagina.png" width="300" style="border-radius:10px;">
+    <br><br>
+    <button onclick="mostrarSeccion('catalogo')">Ver Catálogo</button>
+</section>
+
+<section id="catalogo">
+    <h2>Catálogo de Productos</h2>
+
+    <h3>🎄 Adornos Navideños</h3>
+    <div class="fila">
+        <div class="producto">
+            <img src="botas navideñas.png" alt="Bota Navideña">
+            <h4>Bota Navideña</h4>
+            <p>Bs. 25</p>
+            <button onclick="agregarCarrito('Bota Navideña', 25)">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="recuerdo navideño.png" alt="Recuerdos navideños">
+            <h4>Recuerdos Navideños</h4>
+            <p>Bs. 30</p>
+            <button onclick="agregarCarrito('Recuerdos Navideños', 30)">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="bolas navideñas.png" alt="Bolitas de Navidad">
+            <h4>Bolitas de Navidad</h4>
+            <p>Bs. 20</p>
+            <button onclick="agregarCarrito('Bolitas de Navidad', 20)">Agregar al carrito</button>
+        </div>
+    </div>
+
+    <h3>🪑 Centros de Mesa</h3>
+    <div class="fila">
+        <div class="producto">
+            <img src="centro de cumpleaños.png" alt="Cumpleaños">
+            <h4>Cumpleaños</h4>
+            <p>Bs. 40</p>
+            <button onclick="agregarCarrito('Centro Cumpleaños', 40)">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="centro de mesa 15.png" alt="15 Años">
+            <h4>15 Años</h4>
+            <p>Bs. 50</p>
+            <button onclick="agregarCarrito('Centro 15 Años', 50)">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="centro de graduacion.png" alt="Promociones">
+            <h4>Promociones</h4>
+            <p>Bs. 45</p>
+            <button onclick="agregarCarrito('Centro Promociones', 45)">Agregar al carrito</button>
+        </div>
+    </div>
+
+    <h3>💐 Ramos de Flores</h3>
+    <div class="fila">
+        <div class="producto">
+            <img src="ramo de amor.png" alt="Ramo Amor">
+            <h4>Ramo Amor</h4>
+            <p>Bs. 35</p>
+            <button onclick="agregarCarrito('Ramo Amor', 35)">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="centro de graduacion.png" alt="Ramo Graduación">
+            <h4>Graduaciones</h4>
+            <p>Bs. 40</p>
+            <button onclick="agregarCarrito('Ramo Graduación', 40)">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+            <img src="ramo de cumpleaños.png" alt="Ramo Cumpleaños">
+            <h4>Cumpleaños</h4>
+            <p>Bs. 30</p>
+            <button onclick="agregarCarrito('Ramo Cumpleaños', 30)">Agregar al carrito</button>
+        </div>
+    </div>
+</section>
+
+<section id="carrito">
+    <h2>🛒 Tu Carrito</h2>
+    <ul id="listaCarrito" class="carrito-lista"></ul>
+    <h3 id="total">Total: Bs. 0</h3>
+    <button onclick="vaciarCarrito()">Vaciar carrito</button>
+    <button onclick="alert('¡Gracias por tu compra! ❤️')">Finalizar compra</button>
+</section>
+
+<section id="contacto">
+    <h2>📞 Contáctanos</h2>
+
+    <p><strong>Correo electrónico:</strong></p>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=encantoartesanal.tdd@gmail.com" target="_blank">
+        ✉ Enviar correo
+    </a>
+
+    <p><strong>WhatsApp:</strong></p>
+    <a href="https://wa.me/message/W43JGBWSI6DOL1" target="_blank">📱 Hacer clic para escribir</a>
+
+    <p><strong>Facebook:</strong></p>
+    <a href="https://www.facebook.com/share/16bczzoNs9/" target="_blank">📘 Ir a Facebook</a>
+
+    <p><strong>Instagram:</strong></p>
+    <a href="https://www.instagram.com/encanto_artesanal258?igsh=MWJpeHh3YXZ3Nnl5ag==" target="_blank">📷 Ir a Instagram</a>
+</section>
+
+<footer>
+    <p>© 2025 Encanto Artesanal | Creado por 3 estudiantes</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
